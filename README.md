@@ -1,7 +1,7 @@
 # Accueil facile
 
 Écran d'accueil simplifié pour tablette Samsung : à chaque déverrouillage, deux grandes
-applications au choix et le retour au menu principal.
+applications au choix, les journaux et le retour au menu principal.
 
 ## Changer les applications à distance
 
@@ -20,6 +20,17 @@ environ cinq minutes à diffuser un changement.
 - Si l'application n'est pas installée sur la tablette, le bouton ouvre sa page Play Store.
 - Un choix fait directement sur la tablette reste valable jusqu'à la prochaine modification
   de ce fichier.
+
+## Changer les journaux à distance
+
+Dans le même fichier, `journal1` à `journal6` contiennent l'adresse des sites et `titre1` à
+`titre6` les noms affichés. Pour ajouter un journal, ajouter deux lignes :
+
+    journal4 = https://www.letemps.ch/
+    titre4 = Le Temps
+
+Pour en retirer un, vider sa ligne `journal`. Sans aucun journal, la tablette affiche les trois
+d'origine : Blick, Le Matin et 20 minutes.
 
 ## Mises à jour
 
