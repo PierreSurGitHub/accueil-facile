@@ -25,3 +25,9 @@ titre2 = Le Matin
 
 journal3 = https://www.20min.ch/fr
 titre3 = 20 minutes
+
+journal4 = https://www.watson.ch/fr/
+titre4 = Watson
+
+journal5 = https://insideparadeplatz.ch
+titre5 = Inside Paradeplatz
