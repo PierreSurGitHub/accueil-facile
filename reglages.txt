@@ -1,0 +1,14 @@
+# Réglages de l'écran « Accueil facile ».
+# Écrire après le signe =, puis enregistrer (Commit changes).
+#
+# application : le lien Play Store de l'application (Partager > Copier le lien).
+# nom         : le nom affiché sur le bouton. Vide = nom habituel de l'application.
+#
+# Une ligne « application » laissée vide ne change rien sur la tablette.
+# Ce fichier est public : pas de nom de famille, de numéro ni de mot de passe.
+
+application1 =
+nom1 =
+
+application2 =
+nom2 =
