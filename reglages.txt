@@ -4,11 +4,14 @@
 # application : le lien Play Store de l'application (Partager > Copier le lien).
 # nom         : le nom affiché sur le bouton. Vide = nom habituel de l'application.
 #
+# placide     : les applications du bouton « Placide Apps », de placide1 à placide8.
+# nomplacide  : le nom affiché pour chacune. Vide = nom habituel de l'application.
+#
 # journal     : l'adresse du site, de journal1 à journal6.
 # titre       : le nom affiché pour ce journal. Vide = l'adresse du site.
 #
 # Une ligne « application » laissée vide ne change rien sur la tablette.
-# Pour retirer un journal, vider sa ligne « journal ».
+# Pour retirer un journal ou une application de Placide Apps, vider sa ligne.
 # Ce fichier est public : pas de nom de famille, de numéro ni de mot de passe.
 
 application1 =
@@ -16,6 +19,12 @@ nom1 =
 
 application2 =
 nom2 =
+
+placide1 = https://play.google.com/store/apps/details?id=com.orange.mail.fr
+nomplacide1 = Orange Mail
+
+placide2 = https://play.google.com/store/apps/details?id=com.google.android.gm
+nomplacide2 = Gmail
 
 journal1 = https://www.blick.ch/fr/
 titre1 = Blick

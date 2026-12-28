@@ -1,7 +1,7 @@
 # Accueil facile
 
 Écran d'accueil simplifié pour tablette Samsung : à chaque déverrouillage, deux grandes
-applications au choix, les journaux et le retour au menu principal.
+applications au choix, les journaux, le groupe « Placide Apps » et le retour au menu principal.
 
 ## Changer les applications à distance
 
@@ -20,6 +20,17 @@ environ cinq minutes à diffuser un changement.
 - Si l'application n'est pas installée sur la tablette, le bouton ouvre sa page Play Store.
 - Un choix fait directement sur la tablette reste valable jusqu'à la prochaine modification
   de ce fichier.
+
+## Changer « Placide Apps » à distance
+
+Dans le même fichier, `placide1` à `placide8` contiennent les liens Play Store des applications
+et `nomplacide1` à `nomplacide8` les noms affichés. Pour en ajouter une :
+
+    placide3 = https://play.google.com/store/apps/details?id=com.whatsapp
+    nomplacide3 = WhatsApp
+
+Pour en retirer une, vider sa ligne `placide`. Si une application n'est pas installée, son bouton
+ouvre sa page dans le Play Store.
 
 ## Changer les journaux à distance
 
