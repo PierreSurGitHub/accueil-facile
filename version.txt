@@ -1,5 +1,5 @@
 # Écrit par publier.sh, ne pas modifier à la main.
-code = 2
-nom = 1.1
-fichier = accueil-facile-1.1.apk
-sha256 = fe743b332d574dde8b77e16c726d41c79e5587e9fffd0154cd975e0d0b44118e
+code = 3
+nom = 1.2
+fichier = accueil-facile-1.2.apk
+sha256 = 2ffa4a3a1899d53b9c451bb3fbac2f46e0e7bfe37398826b6faaa9318699dbf3
